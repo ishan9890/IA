@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+ipympl>=0.9
+jupyter>=1.0
